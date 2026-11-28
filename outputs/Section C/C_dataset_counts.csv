@@ -1,0 +1,7 @@
+Class,Train,Validation,Test
+Angry,850,150,250
+Frightful,850,150,250
+Happy,850,150,250
+Neutral,850,150,250
+Sad,850,150,250
+Surprised,850,150,250

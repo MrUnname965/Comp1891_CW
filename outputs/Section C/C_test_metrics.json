@@ -1,0 +1,35 @@
+{
+  "dataset": "FER2013 labeled held-out test split",
+  "classes": [
+    "Angry",
+    "Frightful",
+    "Happy",
+    "Neutral",
+    "Sad",
+    "Surprised"
+  ],
+  "best_epoch": 11,
+  "test_accuracy": 0.43,
+  "test_macro_f1": 0.43056057544909404,
+  "architecture": "ExpressionCNN_sample",
+  "source_format": "image_folders",
+  "seed": 42,
+  "n_train": 5100,
+  "n_validation": 900,
+  "best_validation_macro_f1": 0.46579562890749227,
+  "epochs": 12,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "n_test": 1500,
+  "false_neutral_count": 137,
+  "false_neutral_rate_non_neutral": 0.1096,
+  "neutral_precision": 0.4219409282700422
+}
